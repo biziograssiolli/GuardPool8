@@ -1,0 +1,2 @@
+C:\guardpool8-deploy\emcc-props.json
+C:\guardpool8-deploy\web.config
